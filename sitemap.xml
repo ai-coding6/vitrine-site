@@ -38,8 +38,15 @@
 
   <url>
     <loc>https://vitrineasia.com/movements</loc>
-    <lastmod>2026-04-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://vitrineasia.com/movements/urban-revivo-senayan-city-flagship</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
